@@ -1,4 +1,3 @@
-### Commands:
 **/vote-create <name> [args]** <br>
 Permission: *vote.create* <br>
 Creates a new vote. **/vote-list** to list all registered vote applications.
