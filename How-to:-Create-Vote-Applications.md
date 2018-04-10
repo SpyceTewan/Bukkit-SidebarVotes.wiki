@@ -139,5 +139,5 @@ Let's export and test!
 
 You can see, that we now have *Diamonds* as a voting option
 ![](http://tewan.diem.cl/webspace/sidebarvotesgithub/1.png)
-http://tewan.diem.cl/webspace/sidebarvotesgithub/1.png
-http://tewan.diem.cl/webspace/sidebarvotesgithub/1.png
+![](http://tewan.diem.cl/webspace/sidebarvotesgithub/1.png)
+![](http://tewan.diem.cl/webspace/sidebarvotesgithub/1.png)
