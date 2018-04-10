@@ -55,29 +55,80 @@ public class VoteDiamond extends VoteApplication{
 }
 ```
 
-**There are 3 event methods. onCreated(String[] args) onAccepted() and onFailed()**<br>
-For now, we want to add all 3 of them
+**There are 3 event methods. **onCreated(String[] args)** onAccepted()** and **onFailed()**<br>
+
 ```java
 public class VoteDiamond extends VoteApplication{
 
-	public VoteDiamond() {
-		super("Diamonds", "Drop free diamonds!", "/vote-create diamonds !! :D");
-	}
-	
 	@Override
 	public boolean onCreated(String[] args) {
-		return false;
+		return true;
 	}
-	
+
 	@Override
 	public void onAccepted() {
-		
 	}
 	
 	@Override
 	public void onFailed() {
-		
 	}
 	
 }
+```
+
+Here is the explaination of those 3 methods:
+### onCreated(String[] args)
+Is being called, when someone tries so start this vote. The arguments are the command arguments, so if you would type /vote-create diamonds 5, the 5 would be the first String in the args array.
+The onCreated() method is being called, before the vote goes live. That means, that you can evaluate the arguments and use them as parameters for your vote. I will be using the first argument to tell, how many diamonds to drop and change the description to show the number. 
+
+*return true*: Vote gets live!<br>
+*return false* Vote gets cancelled and the voting player will get the info message sent to them.
+
+### onAccepted()
+Is being called, if the vote passes. The function of your vote application will be in here!
+
+### onFailed()
+Is being called, if the vote fails. It doesn't have any common practical use but is there, just in case.
+
+
+Let's now add code to **onAccepted()** to give the voting player (From now on being called origin) one diamond and send the message *Sorry :( Better luck next time!* if it fails!
+
+```java
+public class VoteDiamond extends VoteApplication{
+
+	...
+
+	@SuppressWarnings("deprecation") // Deprication is here because of updateInventory()
+	@Override
+	public void onAccepted() {
+		getOrigin().getInventory().addItem(new ItemStack(Material.DIAMOND, 1));
+		getOrigin().updateInventory();
+	}
+	
+	@Override
+	public void onFailed() {
+		getOrigin().sendMessage("Sorry :( Better luck next time!");
+	}
+	
+}
+```
+
+This is our code. The last thing we need to do, is to register our VoteApplication in the VoteManager.
+
+*Addon Plugin Main Class*
+```java
+package at.tewan.plugins.vote.addon;
+
+import org.bukkit.plugin.java.JavaPlugin;
+
+import at.tewan.plugins.vote.managers.VoteManager;
+
+public class Main extends JavaPlugin {
+	
+	@Override
+	public void onEnable() {
+		VoteManager.register(new VoteDiamond()); // <== Passing a new object is okay because it will be cleared anyways!
+	}
+}
+
 ```
