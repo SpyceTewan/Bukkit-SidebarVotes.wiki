@@ -139,5 +139,15 @@ Let's export and test!
 
 You can see, that we now have *Diamonds* as a voting option
 ![](http://tewan.diem.cl/webspace/sidebarvotesgithub/1.png)
-![](http://tewan.diem.cl/webspace/sidebarvotesgithub/1.png)
-![](http://tewan.diem.cl/webspace/sidebarvotesgithub/1.png)
+
+As you can see, I can start the vote when typing /vote-create diamonds!
+![](http://tewan.diem.cl/webspace/sidebarvotesgithub/2.png)
+
+When the vote passes, I get my diamond!
+![](http://tewan.diem.cl/webspace/sidebarvotesgithub/3.png)
+
+Here I denied the vote with /vote-deny and I got the message
+![](http://tewan.diem.cl/webspace/sidebarvotesgithub/4.png)
+
+We're done! Those are the basics of making an addon for SidbarVotes!
+The library has many more functions, see the sidebar for documenation on further features!
