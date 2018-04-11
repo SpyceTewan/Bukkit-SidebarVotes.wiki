@@ -1,2 +1,2 @@
-**Note: ** The basics to use this class can be found [here](https://github.com/SpyceTewan/Bukkit-SidebarVotes/wiki/first-addon)
+**Note:** The basics to use this class can be found [here](https://github.com/SpyceTewan/Bukkit-SidebarVotes/wiki/first-addon)
 
