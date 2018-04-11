@@ -1,3 +1,2 @@
-| Addon creation |
-| -------------- |
-| First Addon walkthrough
+# Addon creation
+- First Addon walkthrough
