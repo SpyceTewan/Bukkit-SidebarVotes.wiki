@@ -3,4 +3,4 @@
 - [Permissions](https://github.com/SpyceTewan/Bukkit-SidebarVotes/wiki/Permissions)
 
 # API Reference
-- [Permissions](https://github.com/SpyceTewan/Bukkit-SidebarVotes/wiki/Permissions)
+- [First addon](https://github.com/SpyceTewan/Bukkit-SidebarVotes/wiki/Permissions)
